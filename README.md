@@ -23,12 +23,12 @@ GlowDesk solves this by giving a clear overview of leads, clients, and tasks.
 ### 1. Overview Dashboard
 Shows lead activity from January to June and recent activity, so the owner can quickly see business growth and the latest enquiries.
 
-![Overview](<img width="390" height="844" alt="Overview" src="https://github.com/user-attachments/assets/2b090bcd-673e-4e32-9d8c-dfb1991a1420" />)
+![Overview] <img width="390" height="844" alt="Overview" src="https://github.com/user-attachments/assets/2b090bcd-673e-4e32-9d8c-dfb1991a1420" />
 
 ### 2. Lead Pipeline
 Leads are organised by stage, for example Proposal and Booked. Each lead shows the client name, service of interest, and estimated value in Rand.
 
-![Leads Pipeline](<img width="390" height="844" alt="Lead pipeline" src="https://github.com/user-attachments/assets/83c45e4e-5e45-4d21-846e-67a0b20b004e" />)
+![Leads Pipeline] <img width="390" height="844" alt="Lead pipeline" src="https://github.com/user-attachments/assets/83c45e4e-5e45-4d21-846e-67a0b20b004e" />
 
 ### 3. Client List
 All clients are listed with contact details and a status pill: New, Active, or At risk. At risk helps identify clients who need a follow-up before they are lost.
@@ -39,12 +39,12 @@ All clients are listed with contact details and a status pill: New, Active, or A
 ### 4. Task Tracker
 Daily follow-ups are listed with checkboxes, priority levels (High, Medium, Low), and due times. Summary cards show open tasks, tasks due today, and overdue tasks.
 
-![Tasks](<img width="390" height="844" alt="Tasks and follow-ups" src="https://github.com/user-attachments/assets/870886c4-4186-40fd-824c-a3d55e6c113c" />)
+![Tasks] <img width="390" height="844" alt="Tasks and follow-ups" src="https://github.com/user-attachments/assets/870886c4-4186-40fd-824c-a3d55e6c113c" />
 
 ### 5. Add New Lead
 A simple form to capture a new enquiry with name, service, estimated value, and pipeline stage.
 
-![Add Lead](<img width="390" height="844" alt="Add new lead" src="https://github.com/user-attachments/assets/9b179bb2-81d9-42bb-b4e4-28190d71f769" />)
+![Add Lead] <img width="390" height="844" alt="Add new lead" src="https://github.com/user-attachments/assets/9b179bb2-81d9-42bb-b4e4-28190d71f769" />
 
 ## UX Flow
 Overview → Leads → Add New Lead → Clients → Tasks
